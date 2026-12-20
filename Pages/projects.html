@@ -2,35 +2,170 @@
 <html lang="en">
 <head>
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DTJDJ8NXVN"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DTJDJ8NXVN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-DTJDJ8NXVN');
+    </script>
 
-  gtag('config', 'G-DTJDJ8NXVN');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Ink & Insights</title>
+    <title>Editing Portfolio — 25+ Books Across Romance, Romantasy, Fantasy &amp; More | Ink &amp; Insights</title>
+    <meta name="description" content="See the manuscripts I've edited across romance, romantasy, fantasy, poetry and more, with real author testimonials. Multi-genre book editing you can trust.">
     <link rel="icon" type="image/png" href="../Logos/logo.png">
     <link rel="stylesheet" href="../Css/styles.css">
     <link rel="stylesheet" href="../Css/pages-styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* ═══════════ PORTFOLIO STATS + GENRE BREAKDOWN ═══════════ */
+        .portfolio-stats { padding: 10px 0 30px; }
+
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+            max-width: 760px;
+            margin: 0 auto 50px;
+            padding: 0 20px;
+        }
+        .stat-block {
+            text-align: center;
+            padding: 30px 14px;
+            background: linear-gradient(160deg, #ffffff, #fbeef0);
+            border: 1px solid #efd9dd;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(128, 2, 32, 0.07);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .stat-block::after {
+            content: '';
+            position: absolute;
+            width: 60px; height: 60px;
+            border-radius: 50%;
+            background: rgba(128, 2, 32, 0.04);
+            bottom: -22px; right: -18px;
+        }
+        .stat-block:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(128, 2, 32, 0.12);
+        }
+        .stat-number {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        .stat-number span { color: var(--accent); }
+        .stat-label {
+            font-size: 0.72rem;
+            color: #8a5560;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 600;
+            position: relative;
+            z-index: 1;
+        }
+        .stat-block.feature {
+            background: linear-gradient(160deg, #800220, #5a0118);
+            border-color: #5a0118;
+            box-shadow: 0 10px 30px rgba(128, 2, 32, 0.22);
+        }
+        .stat-block.feature::after { background: rgba(255, 255, 255, 0.06); }
+        .stat-block.feature .stat-number { color: #fff; }
+        .stat-block.feature .stat-number span { color: #e8b9c4; }
+        .stat-block.feature .stat-label { color: #f0d5da; }
+
+        .genre-breakdown {
+            max-width: 620px;
+            margin: 0 auto 30px;
+            padding: 0 20px;
+        }
+        .genre-breakdown h2 {
+            text-align: center;
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 24px;
+        }
+        .genre-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .genre-name {
+            width: 165px;
+            flex-shrink: 0;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            text-align: right;
+        }
+        .genre-track {
+            flex: 1;
+            background: #f4e7e9;
+            border-radius: 30px;
+            height: 26px;
+            padding: 3px;
+            box-shadow: inset 0 1px 3px rgba(128, 2, 32, 0.08);
+        }
+        .genre-fill {
+            height: 100%;
+            min-width: 58px;            /* keeps "1 each" readable on short bars */
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 11px;
+            box-sizing: border-box;
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 700;
+            white-space: nowrap;
+            transition: width 0.9s ease;
+        }
+        .fill-top { background: linear-gradient(90deg, #a03048, #800220); }
+        .fill-mid { background: linear-gradient(90deg, #c08596, #a03048); }
+        .fill-low { background: linear-gradient(90deg, #d3aab4, #b1707e); }
+        .genre-extra {
+            text-align: center;
+            font-size: 0.78rem;
+            color: var(--text-light);
+            font-style: italic;
+            margin-top: 18px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .stats-row { grid-template-columns: 1fr 1fr; gap: 14px; }
+            .stat-number { font-size: 2.1rem; }
+            .genre-name { width: 108px; font-size: 0.76rem; }
+        }
+    </style>
 </head>
 <body>
     <nav class="navbar">
         <div class="container">
             <div class="nav-wrapper">
-                <a href="../index.html" class="logo"><img src="logo.png" alt="Ink & Insights Logo"><span>Ink & Insights</span></a>
-                <button class="mobile-menu-toggle"><span></span><span></span><span></span></button>
+                <a href="../index.html" class="logo"><img src="../Logos/logo.png" alt="Ink &amp; Insights Logo"><span>Ink &amp; Insights</span></a>
+                <button class="mobile-menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
                 <ul class="nav-menu">
-                   <li><a href="../index.html" class="nav-link">Home</a></li>
-                <li><a href="../Pages/services.html" class="nav-link">Services</a></li>  
-                <li><a href="../Pages/projects.html" class="nav-link">Projects</a></li>
-                <li><a href="../Pages/credentials.html" class="nav-link">Credentials</a></li>
-                <li><a href="../Pages/about.html" class="nav-link">About</a></li>
-                <li><a href="../Pages/contact.html" class="nav-link cta-nav">Contact</a></li>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../Pages/services.html" class="nav-link">Services</a></li>
+                    <li><a href="../Pages/projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="../Pages/credentials.html" class="nav-link">Credentials</a></li>
+                    <li><a href="../Pages/about.html" class="nav-link">About</a></li>
+                    <li><a href="../Pages/contact.html" class="nav-link cta-nav">Contact</a></li>
                 </ul>
             </div>
         </div>
@@ -39,83 +174,520 @@
     <main>
         <div class="page-header">
             <div class="container">
-                <h1 class="page-title">Featured Projects</h1>
-                <p class="page-subtitle">You can find here all the exciting projects I’m currently working on, along with those I’ve had the privilege of bringing to life. It’s an honor to collaborate with talented authors, helping them refine their stories and connect with their audience</p>
+                <h1 class="page-title">Editing</h1>
+                <p class="page-subtitle">Here’s a look at the incredible editing projects I’m currently working on and those I’ve had the privilege of completing. I’m thankful to collaborate with talented authors, helping refine their stories and bring their visions to life.</p>
             </div>
         </div>
 
-        <section class="content-section">
+        <!-- ═══════════ PORTFOLIO STATS + GENRE BREAKDOWN ═══════════
+             These numbers are calculated AUTOMATICALLY from the book cards below.
+             To add a book: just add a card with data-genre="..." — no maths needed!
+             (The numbers written here are only a fallback if JavaScript is off.) -->
+        <section class="portfolio-stats">
             <div class="container">
-              <div class="projects-grid">
-    <a href="../Pages/editing.html" class="project-card animate-on-scroll" target="_blank">
-        <div class="project-image">
-            <div class="project-category">Editing</div>
-        </div>
-        <div class="project-content">
-    
-            <p>Here’s a look at the incredible editing projects I’m currently working on and those I’ve had the privilege of completing...</p>
-            <div class="project-stats">
-            </div>
-        </div>
-    </a>
+                <div class="stats-row">
+                    <div class="stat-block">
+                        <div class="stat-number" data-stat="books">27</div>
+                        <div class="stat-label">Books Edited</div>
+                    </div>
+                    <div class="stat-block">
+                        <div class="stat-number" data-stat="genres">16</div>
+                        <div class="stat-label">Genres &amp; Subgenres</div>
+                    </div>
+                    <div class="stat-block">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Editing Services</div>
+                    </div>
+                    <div class="stat-block">
+                        <div class="stat-number" data-stat="repeat">5</div>
+                        <div class="stat-label">Repeat Authors</div>
+                    </div>
+                </div>
 
-    <a href="../Pages/formatting.html" class="project-card animate-on-scroll" target="_blank">
-        <div class="project-image">
-            <div class="project-category">Formatting</div>
-        </div>
-        <div class="project-content">
-            <p>You’ve spent months—maybe years—perfecting every word. Now, let’s make sure your book looks just as beautiful as it reads. I take your manuscript...</p>
-            <div class="project-stats">
-            </div>
-        </div>
-    </a>
+                <div class="genre-breakdown">
+                    <h2>Genres I've Worked In</h2>
 
-</div>
+                    <div id="genre-bars">
+                        <div class="genre-row"><span class="genre-name">Contemporary Romance</span><div class="genre-track"><div class="genre-fill fill-top" style="width:100%;">6</div></div></div>
+                        <div class="genre-row"><span class="genre-name">Romantasy</span><div class="genre-track"><div class="genre-fill fill-top" style="width:83%;">5</div></div></div>
+                        <div class="genre-row"><span class="genre-name">Fantasy</span><div class="genre-track"><div class="genre-fill fill-top" style="width:83%;">5</div></div></div>
+                        <div class="genre-row"><span class="genre-name">Dark Romance</span><div class="genre-track"><div class="genre-fill fill-mid" style="width:50%;">3</div></div></div>
+                        <div class="genre-row"><span class="genre-name">Poetry</span><div class="genre-track"><div class="genre-fill fill-low" style="width:33%;">2</div></div></div>
+                        <div class="genre-row"><span class="genre-name">Historical Suspense</span><div class="genre-track"><div class="genre-fill fill-low" style="width:33%;">2</div></div></div>
+                        <div class="genre-row"><span class="genre-name">Horror</span><div class="genre-track"><div class="genre-fill fill-low" style="width:33%;">2</div></div></div>
+                        <div class="genre-row"><span class="genre-name">Others</span><div class="genre-track"><div class="genre-fill fill-low" style="width:17%;">1 each</div></div></div>
+                    </div>
+
+                    <p class="genre-extra" id="genre-extra">Contemporary Fiction · Dystopian Sci-Fi</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════ BOOK GRID ═══════════
+             data-genre = the main group used for the bar chart
+             genre-tag  = the exact (sub)genre shown on the card -->
+        <section class="content-section">
+            <div class="testimonial-grid">
+
+                <div class="card" data-genre="Poetry">
+                    <div class="header">
+                        <img src="../Book Covers/417MPy6o4lL._SY445_SX342_ControlCacheEqualizer_.jpg" alt="The One I'm Meant to Love" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">The One I'm Meant to Love</h2>
+                        <p class="author">by Nathaly Camilla Genao</p>
+                        <div class="genre-tags"><span class="genre-tag">Poetry</span></div>
+                        <p class="feedback">"Working with Avery Jensen has been amazing. I felt very confident that my book was in the right hands. I highly recommend her editing services. I am extremely happy with the results."</p>
+                        <div class="tags"><span class="tag">Full-Service Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Contemporary Romance">
+                    <div class="header">
+                        <img src="../Book Covers/221497198.jpg" alt="Before Dawn" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Before Dawn</h2>
+                        <p class="author">by Jada West</p>
+                        <div class="genre-tags"><span class="genre-tag">Billionaire Romance</span></div>
+                        <p class="feedback">"Working with you was an amazing experience, and I truly appreciated your attention to detail in your manuscript critique. You helped open my eyes to certain tones and flaws in my writing while also highlighting its strengths, which I deeply appreciate. You handled my book with care, and your insights were invaluable. I will definitely be coming to you in the future. Thank you so much again!"</p>
+                        <div class="tags"><span class="tag">Manuscript Critique</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Contemporary Romance">
+                    <div class="header">
+                        <img src="../Book Covers/71k5bqi-6UL._SL1500_.jpg" alt="More to Lily" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">More to Lily</h2>
+                        <p class="author">by K. Jaspersen</p>
+                        <div class="genre-tags"><span class="genre-tag">Contemporary Romance</span></div>
+                        <p class="feedback">"I had such a good experience with Avery! I didn’t use an editor with my first book, so I chose to get an editor for my second. When she provided me a sample edit of my first chapter, I loved how she pointed out things that I didn’t even notice, which is why I went with her immediately! She did line editing for me and even throughout my book, she gave it critique and also a ton of praise which I loved!"</p>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Poetry">
+                    <div class="header">
+                        <img src="../Book Covers/Red and Yellow Minimalist Modern Creative Lost Man Without Head Book Cover.png" alt="You Let Me Fly" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">You Let Me Fly</h2>
+                        <p class="author">by Jo-Anne Santos</p>
+                        <div class="genre-tags"><span class="genre-tag">Poetry</span></div>
+                        <p class="feedback">"I’m so glad I hired Avery. She edited my manuscript exactly the way I envisioned. She was comprehensive, understanding, and thorough. She’s the best in the business and I recommend her to all my writer colleagues."</p>
+                        <div class="tags"><span class="tag">Full-Service Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Romantasy">
+                    <div class="header">
+                        <img src="../Book Covers/22.png" alt="Echoes in Flame" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Echoes in Flame</h2>
+                        <p class="author">by Aria Lockley</p>
+                        <div class="genre-tags"><span class="genre-tag">Dark Romantasy</span></div>
+                        <p class="feedback">"Working with Avery was a wonderful experience! She took the time to respond to any questions I had about edits, provided resources, and shared her excitement about the book. I loved how collaborative everything was. After I was scammed by a different editor and needed someone for a last minute deadline, she stepped up to the plate and finished the edits timely. Avery was mindful of my situation, and was able to foster trust and make sure I felt comfortable working with a new editor."</p>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Dystopian Sci-Fi">
+                    <div class="header">
+                        <img src="../Book Covers/41WKYbMfM3L._SY445_SX342_ControlCacheEqualizer_.jpg" alt="Deception of Kings" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Deception of Kings</h2>
+                        <p class="author">by Hunter Roxie</p>
+                        <div class="genre-tags"><span class="genre-tag">Dystopian Sci-Fi</span></div>
+                        <p class="feedback">"Avery was so kind and thoughtful during her time working on my manuscript. She has an incredible way of explaining grammatical errors without coming off as condescending. With this being my debut novel, I was anxious to hand my manuscript over to just anyone, but I felt like I could trust Avery right away. Not only was she thorough and professional, she was also extremely supportive! I found myself looking forward to her little notes throughout my manuscript explaining how she felt about a scene. I would recommend her services to anyone, especially a debut novelist. 🩵"</p>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Contemporary Romance">
+                    <div class="header">
+                        <img src="../Book Covers/81WhwJYfA5L._SL1500_.jpg" alt="Through the Glory and the Mess" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Through the Glory and the Mess</h2>
+                        <p class="author">by Aya Winter</p>
+                        <div class="genre-tags"><span class="genre-tag">Contemporary Romance</span></div>
+                        <p class="feedback">"Very positive. Very friendly. A joy to work with. Very quick responses too."</p>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Historical Suspense">
+                    <div class="header">
+                        <img src="../Book Covers/814nueltjKL._SL1500_.jpg" alt="The Mark of Thieves" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">The Mark of Thieves</h2>
+                        <p class="author">by Kate Malden</p>
+                        <div class="genre-tags"><span class="genre-tag">Historical Suspense</span></div>
+                        <p class="feedback">"Avery did an excellent job proofreading my manuscript and pulling ideas for social media content. I was particularly impressed with her ability to find errors both I and my first proofreader had missed. Her suggestions made sense and she improved the conciseness, readability, and overall quality of my work. Her content pull was also excellent; she provided some great ideas, some of which I put into practice right away. She was enthusiastic and supportive throughout the entire process. I would recommend her proofreading and content pulling services to other authors in the future. Thank you so much, Avery!"</p>
+                        <div class="tags">
+                            <span class="tag">Proofreading</span>
+                            <span class="tag">Content Pulling</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Dark Romance">
+                    <div class="header">
+                        <img src="../Book Covers/241604392.jpg" alt="Broken by Them" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Broken by Them</h2>
+                        <p class="author">by MZ Rylan</p>
+                        <div class="genre-tags"><span class="genre-tag">Dark Romance</span></div>
+                        <p class="feedback">"I loved working with Inked Services, Avery is AMAZING! She gave my novel all the care it deserved. Her feedback was relevant, helpful and integral to making the story what it now is. I could not be happier. 10/10 recommend."</p>
+                        <div class="tags"><span class="tag">Developmental Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Romantasy">
+                    <div class="header">
+                        <img src="../Book Covers/241456817.jpg" alt="A Storm of Fire and Ash" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">A Storm of Fire and Ash</h2>
+                        <p class="author">by CJ Greiser</p>
+                        <div class="genre-tags"><span class="genre-tag">Romantasy</span></div>
+                        <p class="feedback">"Avery was amazing to work with! Her edits were great and professional, and I feel we worked really well together. 100/10 rating"</p>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Romantasy">
+                    <div class="header">
+                        <img src="../Book Covers/71RLH3UTyGL._SL1500_.jpg" alt="A Storm of Wind and Ice" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">A Storm of Wind and Ice</h2>
+                        <p class="author">by CJ Greiser</p>
+                        <div class="genre-tags"><span class="genre-tag">Romantasy</span></div>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Dark Romance">
+                    <div class="header">
+                        <img src="../Book Covers/229072405.jpg" alt="Breaking Raelynn" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Breaking Raelynn</h2>
+                        <p class="author">by Sylvia Dark</p>
+                        <div class="genre-tags"><span class="genre-tag">Dark Romance</span></div>
+                        <p class="feedback">"Going from having an editor ghost me to one that has been not just my editor but my cheerleader, helping every step of the way has been such a blessing."</p>
+                        <div class="tags"><span class="tag">Full Editing Package</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Fantasy">
+                    <div class="header">
+                        <img src="../Book Covers/0.jpg" alt="Fangs &amp; Ferns" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Fangs &amp; Ferns</h2>
+                        <p class="author">by Haley Sage</p>
+                        <div class="genre-tags"><span class="genre-tag">Cozy Fantasy</span></div>
+                        <div class="tags"><span class="tag">Full Editing Package</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Historical Suspense">
+                    <div class="header">
+                        <img src="../Book Covers/81qAbXLlSYL._SL1500_.jpg" alt="The Patron Saint of Scoundrels" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">The Patron Saint of Scoundrels</h2>
+                        <p class="author">by Kate Malden</p>
+                        <div class="genre-tags"><span class="genre-tag">Historical Suspense</span></div>
+                        <div class="tags"><span class="tag">Proofreading</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Horror">
+                    <div class="header">
+                        <img src="../Book Covers/0.jpg" alt="Tangled" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Tangled</h2>
+                        <p class="author">by Mara Noir</p>
+                        <div class="genre-tags"><span class="genre-tag">Erotic Horror</span></div>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+        
+
+                <div class="card" data-genre="Contemporary Romance">
+                    <div class="header">
+                        <img src="../Book Covers/A novel chnace.jpg" alt="A Novel Chance" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">A Novel Chance</h2>
+                        <p class="author">by E. S. Rosalynn</p>
+                        <div class="genre-tags"><span class="genre-tag">Contemporary Romance</span></div>
+                        <p class="feedback">"We had a wonderful experience working with Avery at Ink &amp; Insights. Despite a tight turnaround, she was thorough, detail-oriented, and incredibly reliable. Her careful eye helped polish the manuscript and ensure everything was clean and ready to go. We truly appreciated her efficiency and would gladly work with her again."</p>
+                        <div class="tags"><span class="tag">Proofreading</span></div>
+                    </div>
+                </div>
+
+                <!-- Merged: this book was listed twice before -->
+                <div class="card" data-genre="Romantasy">
+                    <div class="header">
+                        <img src="../Book Covers/Until Fire Turns To Gold.jpg" alt="Until Fire Turns to Gold" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Until Fire Turns to Gold</h2>
+                        <p class="author">by Fiore Mae Belle</p>
+                        <div class="genre-tags"><span class="genre-tag">Romantasy</span></div>
+                        <p class="feedback">"Working with Avery has been a dream! She’s kind, patient, and she catches everything! I love her communication. I was scared about working with an editor, but I had the best experience I could ever imagine. She had the most care for my book, and I can’t wait to work with her again!"</p>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Fantasy">
+                    <div class="header">
+                        <img src="../Book Covers/1.png" alt="Redfield: Part 1" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Redfield: Part 1</h2>
+                        <p class="author">by Victoria Cage</p>
+                        <div class="genre-tags"><span class="genre-tag">Dark Fantasy</span></div>
+                        <div class="tags"><span class="tag">Developmental + Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Fantasy">
+                    <div class="header">
+                        <img src="../Book Covers/1.png" alt="Redfield: Part 2" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Redfield: Part 2</h2>
+                        <p class="author">by Victoria Cage</p>
+                        <div class="genre-tags"><span class="genre-tag">Dark Fantasy</span></div>
+                        <div class="tags"><span class="tag">Developmental + Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Fantasy">
+                    <div class="header">
+                        <img src="../Book Covers/1.png" alt="Redfield: Part 3" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Redfield: Part 3</h2>
+                        <p class="author">by Victoria Cage</p>
+                        <div class="genre-tags"><span class="genre-tag">Dark Fantasy</span></div>
+                        <div class="tags"><span class="tag">Developmental + Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Fantasy">
+                    <div class="header">
+                        <img src="../Book Covers/1.png" alt="Redfield: Part 4" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Redfield: Part 4</h2>
+                        <p class="author">by Victoria Cage</p>
+                        <div class="genre-tags"><span class="genre-tag">Dark Fantasy</span></div>
+                        <div class="tags"><span class="tag">Developmental + Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Horror">
+                    <div class="header">
+                        <img src="../Book Covers/FFH.jpg" alt="Falling for Hunger" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Falling for Hunger</h2>
+                        <p class="author">by K.G. Hedemann</p>
+                        <div class="genre-tags"><span class="genre-tag">Paranormal Horror</span></div>
+                        <p class="feedback">"I'm so glad you were able to squeeze me into your schedule. Communication was amazing and being able to see whenever you left a comment gave me a sense of safety. Your comments are easy to understand and implement."</p>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Contemporary Romance">
+                    <div class="header">
+                        <!-- TODO: swap in the real cover when you have it -->
+                        <img src="../Book Covers/0.jpg" alt="Downhill From Here" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Downhill From Here</h2>
+                        <p class="author">by Emma Patrick</p>
+                        <div class="genre-tags"><span class="genre-tag">Sports Romance</span></div>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Romantasy">
+                    <div class="header">
+                        <img src="../Book Covers/Where the Sunset Meets the Waves.jpg" alt="Where the Sunset Meets the Waves" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Where the Sunset Meets the Waves</h2>
+                        <p class="author">by Fiore Mae Belle</p>
+                        <div class="genre-tags"><span class="genre-tag">Romantasy</span></div>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Dark Romance">
+                    <div class="header">
+                        <img src="../Book Covers/Fragile Obsession.jpg" alt="Fragile Obsession" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">Fragile Obsession</h2>
+                        <p class="author">by K. Jaspersen</p>
+                        <div class="genre-tags"><span class="genre-tag">Dark Romance</span></div>
+                        <div class="tags"><span class="tag">Proofreading + Manuscript Evaluation</span></div>
+                    </div>
+                </div>
+
+                <div class="card" data-genre="Contemporary Romance">
+                    <div class="header">
+                        <!-- placeholder cover until the title is announced -->
+                        <img src="../Book Covers/0.jpg" alt="Upcoming rom-com — title to be announced" class="book-cover">
+                    </div>
+                    <div class="content">
+                        <h2 class="title">TBA</h2>
+                        <p class="author">TBA</p>
+                        <div class="genre-tags"><span class="genre-tag">Rom-Com</span></div>
+                        <div class="tags"><span class="tag">Line / Copy Editing</span></div>
+                    </div>
+                </div>
+
+            </div>
         </section>
     </main>
 
-<footer class="footer">
-    <div class="container">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <img src="../Logos/logo.png" alt="Ink & Insights Logo" class="footer-logo">
-                <p class="tagline">Where Creativity Meets Strategy</p>
-                <p class="footer-description">Professional book editing services helping indie authors transform their manuscripts into polished, publishable works.</p>
-                <div style="display:flex;gap:10px;margin-top:16px;">
-                    <a href="https://www.instagram.com/inkandinsightsservices/" target="_blank" rel="noopener" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Instagram</a>
-                    <span style="color:rgba(255,255,255,0.3);">·</span>
-                    <a href="https://www.threads.com/@inkandinsightsservices" target="_blank" rel="noopener" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Threads</a>
-                    <span style="color:rgba(255,255,255,0.3);">·</span>
-                    <a href="mailto:inkndinsightsservices@gmail.com" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Email</a>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../Logos/logo.png" alt="Ink &amp; Insights Logo" class="footer-logo">
+                    <p class="tagline">Where Creativity Meets Strategy</p>
+                    <p class="footer-description">Professional book editing services helping indie authors transform their manuscripts into polished, publishable works.</p>
+                    <div style="display:flex;gap:10px;margin-top:16px;">
+                        <a href="https://www.instagram.com/inkandinsightsservices/" target="_blank" rel="noopener" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Instagram</a>
+                        <span style="color:rgba(255,255,255,0.3);">·</span>
+                        <a href="https://www.threads.com/@inkandinsightsservices" target="_blank" rel="noopener" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Threads</a>
+                        <span style="color:rgba(255,255,255,0.3);">·</span>
+                        <a href="mailto:inkndinsightsservices@gmail.com" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Email</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../Pages/services.html">Services</a></li>
+                        <li><a href="../Pages/projects.html">Projects</a></li>
+                        <li><a href="../Pages/credentials.html">Credentials</a></li>
+                        <li><a href="../Pages/about.html">About</a></li>
+                        <li><a href="../Pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Get in Touch</h3>
+                    <ul>
+                        <li><a href="mailto:inkndinsightsservices@gmail.com">Send an email</a></li>
+                        <li><a href="../Pages/contact.html">Free Sample Edit</a></li>
+                        <li><a href="https://form.jotform.com/260745240333046" target="_blank" rel="noopener">Budget Form</a></li>
+                        <li><a href="../Pages/services.html">View Services</a></li>
+                    </ul>
                 </div>
             </div>
-            <div class="footer-column">
-                <h3>Pages</h3>
-                <ul>
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../Pages/services.html">Services</a></li>
-                    <li><a href="../Pages/projects.html">Projects</a></li>
-                    <li><a href="../Pages/credentials.html">Credentials</a></li>
-                    <li><a href="../Pages/about.html">About</a></li>
-                    <li><a href="../Pages/contact.html">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h3>Get in Touch</h3>
-                <ul>
-                    <li><a href="mailto:inkndinsightsservices@gmail.com">Send an email</a></li>
-                    <li><a href="../Pages/contact.html">Free Sample Edit</a></li>
-                    <li><a href="https://form.jotform.com/260745240333046" target="_blank" rel="noopener">Budget Form</a></li>
-                    <li><a href="../Pages/services.html">View Services</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ink &amp; Insights. All rights reserved.</p>
+                <p>Made with 💜 by Avery Jensen</p>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Ink & Insights. All rights reserved.</p>
-            <p>Made with 💜 by Avery Jensen</p>
-        </div>
-    </div>
-</footer>
+    </footer>
+
+    <!-- ═══════════ AUTO GENRE CALCULATOR ═══════════
+         Counts every .card in the grid and rebuilds the stats + bars. -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var cards = Array.prototype.slice.call(document.querySelectorAll('.testimonial-grid .card'));
+        if (!cards.length) return;
+
+        function setStat(name, value) {
+            var el = document.querySelector('[data-stat="' + name + '"]');
+            if (el) el.textContent = value;
+        }
+
+        // 1) Books
+        setStat('books', cards.length);
+
+        // 2) Distinct genres + subgenres (from the tag shown on each card)
+        var subgenres = {};
+        cards.forEach(function (c) {
+            var tag = c.querySelector('.genre-tag');
+            if (tag) subgenres[tag.textContent.trim().toLowerCase()] = true;
+        });
+        setStat('genres', Object.keys(subgenres).length);
+
+        // 3) Repeat authors (2+ books)
+        var authors = {};
+        cards.forEach(function (c) {
+            var a = c.querySelector('.author');
+            if (!a) return;
+            var name = a.textContent.trim().replace(/^by\s+/i, '');
+            if (!name || /^(na|tba|coming soon)$/i.test(name)) return;
+            authors[name] = (authors[name] || 0) + 1;
+        });
+        setStat('repeat', Object.keys(authors).filter(function (n) { return authors[n] > 1; }).length);
+
+        // 4) Genre bars (grouped by data-genre)
+        var groups = {};
+        cards.forEach(function (c) {
+            var g = (c.dataset.genre || 'Other').trim();
+            groups[g] = (groups[g] || 0) + 1;
+        });
+
+        var sorted = Object.keys(groups).sort(function (a, b) {
+            return groups[b] - groups[a] || a.localeCompare(b);
+        });
+        var max = groups[sorted[0]];
+        var main = sorted.filter(function (g) { return groups[g] > 1; });
+        var singles = sorted.filter(function (g) { return groups[g] === 1; });
+
+        function level(n) {
+            var r = n / max;
+            return r >= 0.8 ? 'fill-top' : r >= 0.45 ? 'fill-mid' : 'fill-low';
+        }
+        function row(label, n, text) {
+            var pct = Math.round((n / max) * 100);
+            return '<div class="genre-row"><span class="genre-name">' + label + '</span>' +
+                   '<div class="genre-track"><div class="genre-fill ' + level(n) +
+                   '" data-width="' + pct + '%" style="width:0;">' + text + '</div></div></div>';
+        }
+
+        var html = main.map(function (g) { return row(g, groups[g], groups[g]); }).join('');
+        if (singles.length) html += row('Others', 1, '1 each');
+
+        var bars = document.getElementById('genre-bars');
+        bars.innerHTML = html;
+        document.getElementById('genre-extra').textContent = singles.join(' · ');
+        document.getElementById('genre-extra').style.display = singles.length ? '' : 'none';
+
+        // grow the bars in
+        requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+                bars.querySelectorAll('.genre-fill').forEach(function (f) {
+                    f.style.width = f.dataset.width;
+                });
+            });
+        });
+    });
+    </script>
+
     <script src="../script.js"></script>
     <script defer src="/_vercel/insights/script.js"></script>
 </body>
