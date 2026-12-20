@@ -2,68 +2,115 @@
 <html lang="en">
 <head>
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DTJDJ8NXVN"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DTJDJ8NXVN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-DTJDJ8NXVN');
+    </script>
 
-  gtag('config', 'G-DTJDJ8NXVN');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Ink & Insights</title>
+    <title>About | Ink &amp; Insights</title>
     <meta name="description" content="Meet Avery Jensen: professional book editor, award-nominated poet, and multilingual author offering accessible, voice-preserving editing for authors worldwide.">
-        <link rel="icon" type="image/png" href="../Logos/logo.png">
+    <link rel="icon" type="image/png" href="../Logos/logo.png">
     <link rel="stylesheet" href="../Css/styles.css">
     <link rel="stylesheet" href="../Css/pages-styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Avery Jensen",
-  "url": "https://inkandinsightsservices.com/about",
-  "jobTitle": "Professional Book Editor",
-  "description": "Avery Jensen is a professional book editor and multi-genre author. Founder of Ink & Insights editorial services. Published poet with award-nominated debut collection Laconic. Specialises in romance, fantasy, historical fiction, thriller, and poetry. Works with indie authors worldwide.",
-  "knowsAbout": [
-    "Developmental Editing",
-    "Line Editing",
-    "Copy Editing",
-    "Proofreading",
-    "Book Formatting",
-    "Author Branding",
-    "Romance Fiction",
-    "Fantasy Fiction",
-    "Historical Fiction",
-    "Poetry Editing"
-  ],
-  "hasCredential": {
-    "@type": "EducationalOccupationalCredential",
-    "name": "Professional Book Editor — 20+ Books Edited"
-  },
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Ink & Insights",
-    "url": "https://inkandinsightsservices.com"
-  }
-}
-</script>
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Avery Jensen",
+      "url": "https://inkandinsightsservices.com/about",
+      "jobTitle": "Professional Book Editor",
+      "description": "Avery Jensen is a professional book editor and multi-genre author. Founder of Ink & Insights editorial services. Published poet with award-nominated debut collection Laconic. Specialises in romance, romantasy, fantasy, historical fiction and poetry. Works with indie authors worldwide.",
+      "knowsAbout": [
+        "Developmental Editing",
+        "Line Editing",
+        "Copy Editing",
+        "Proofreading",
+        "Book Formatting",
+        "Author Branding",
+        "Romance Fiction",
+        "Fantasy Fiction",
+        "Historical Fiction",
+        "Poetry Editing",
+        "Web Development"
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Professional Book Editor — 25+ Books Edited"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Ink & Insights",
+        "url": "https://inkandinsightsservices.com"
+      }
+    }
+    </script>
+
+    <style>
+        /* ═══════════ "3 THINGS ABOUT ME" CARDS ═══════════ */
+        .fun-facts {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin: 2.5rem 0;
+        }
+        .fact-card {
+            background: linear-gradient(160deg, #ffffff, #fbeef0);
+            border: 1px solid #efd9dd;
+            border-radius: 18px;
+            padding: 24px 18px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(128, 2, 32, 0.07);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .fact-card:hover {
+            transform: translateY(-6px) rotate(-1deg);
+            box-shadow: 0 18px 40px rgba(128, 2, 32, 0.12);
+        }
+        .fact-card:nth-child(2):hover { transform: translateY(-6px) rotate(1deg); }
+        .fact-emoji {
+            font-size: 2rem;
+            line-height: 1;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .fact-card strong {
+            display: block;
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            color: var(--primary);
+            margin-bottom: 0;
+        }
+        .fact-card p {
+            font-size: 0.88rem;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+        }
+        @media (max-width: 768px) {
+            .fun-facts { grid-template-columns: 1fr; }
+        }
+    </style>
 </head>
 <body>
     <nav class="navbar">
         <div class="container">
             <div class="nav-wrapper">
-                <a href="index.html" class="logo"><img src="logo.png" alt="Ink & Insights Logo"><span>Ink & Insights</span></a>
-                <button class="mobile-menu-toggle"><span></span><span></span><span></span></button>
+                <a href="../index.html" class="logo"><img src="../Logos/logo.png" alt="Ink &amp; Insights Logo"><span>Ink &amp; Insights</span></a>
+                <button class="mobile-menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
                 <ul class="nav-menu">
-              <li><a href="..\Pages\index.html" class="nav-link">Home</a></li>
-                <li><a href="..\Pages\services.html" class="nav-link">Services</a></li>  
-                <li><a href="..\Pages\projects.html" class="nav-link">Projects</a></li>
-                <li><a href="..\Pages\credentials.html" class="nav-link">Credentials</a></li>
-                <li><a href="..\Pages\about.html" class="nav-link">About</a></li>
-                <li><a href="..\Pages\contact.html" class="nav-link cta-nav">Contact</a></li>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../Pages/services.html" class="nav-link">Services</a></li>
+                    <li><a href="../Pages/projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="../Pages/credentials.html" class="nav-link">Credentials</a></li>
+                    <li><a href="../Pages/about.html" class="nav-link">About</a></li>
+                    <li><a href="../Pages/contact.html" class="nav-link cta-nav">Contact</a></li>
                 </ul>
             </div>
         </div>
@@ -82,53 +129,39 @@
                 <div class="about-content-grid">
                     <div class="about-image-container">
                         <div class="image-placeholder">
-                            <img src="..\Book Covers\WhatsApp Image 2026-02-12 at 1.28.07 PM.jpeg">
+                            <img src="../Book Covers/WhatsApp Image 2026-02-12 at 1.28.07 PM.jpeg" alt="Avery Jensen, book editor and founder of Ink &amp; Insights">
                         </div>
                     </div>
                     <div class="about-text">
                         <h2 style="text-align: left; margin-bottom: 2rem;">Hi! I'm Avery Jensen</h2>
 
-                        <p>I'm a professional book editor, multi-genre author, and the founder of Ink & Insights — an editorial services studio built on the belief that every serious author deserves access to quality editing, regardless of budget.</p>
+                        <p>I'm a professional book editor, multi-genre author, and the founder of Ink &amp; Insights — an editorial services studio built on the belief that every serious author deserves access to quality editing, regardless of budget.</p>
 
-                        <p>I'm African, I speak four languages, and I've spent my life moving between worlds — which means I bring a genuinely global perspective to every manuscript I touch. I understand that stories don't belong to one culture, one voice, or one way of seeing the world. And I think that makes me a better editor.</p>
+                        <p>I'm also a writer myself. I'm a published poet — my debut collection <em>Laconic</em> was award-nominated — and I'm currently writing a historical fiction. I know what it feels like to pour your entire soul into a manuscript and then hand it to someone else. That's why I treat every project like it matters. Because it does.</p>
 
-                        <p>I'm also a writer myself. I'm a published poet — my debut collection <em>Laconic</em> was award-nominated — and I'm currently writing a fantasy novel and a historical romance. I know what it feels like to pour your entire soul into a manuscript and then hand it to someone else. That's why I treat every project like it matters. Because it does.</p>
-
-                        <p>I'm an October Libra ♎, which means I will genuinely agonize over every word choice until it's perfectly balanced. Your manuscript couldn't be in better hands.</p>
-
-                        <div class="about-credentials">
-                            <div class="credential-item animate-on-scroll">
-                  
-                                <div>
-                                    <strong>20+ Books Edited</strong>
-                                    <p>Across romance, fantasy, thriller, historical fiction, literary fiction, poetry, and non-fiction</p>
-                                </div>
+                        <!-- ═══════════ 3 THINGS ABOUT ME ═══════════ -->
+                        <div class="fun-facts">
+                            <div class="fact-card animate-on-scroll">
+                              
+                                <strong>Gen Z</strong>
                             </div>
-                            <div class="credential-item animate-on-scroll">
-                    
-                                <div>
-                                    <strong>5-Star Reviews</strong>
-                                    <p>From satisfied authors who've gone on to publish and succeed</p>
-                                </div>
+                            <div class="fact-card animate-on-scroll">
+                             
+                                <strong>October Libra</strong>
                             </div>
-                            <div class="credential-item animate-on-scroll">
-                  
-                                <div>
-                                    <strong>International Clients</strong>
-                                    <p>Working with authors from around the world to bring diverse stories to readers everywhere</p>
-                                </div>
+                            <div class="fact-card animate-on-scroll">
+                           
+                                <strong>Web Developer</strong>
                             </div>
                         </div>
 
-                        <p>I understand that hiring an editor is a significant investment — both financially and emotionally. You're trusting someone with your creative work, and I never take that lightly. That's why I offer free sample edits and flexible payment plans up to 12 months, because professional editing should be within reach for every author with a story worth telling.</p>
-
-                        <p class="about-extra">When I'm not editing or writing, you'll find me at the piano 🎹, eating sushi for the third time this week , deep in an indie or 80s playlist, or working through my German flashcards (C1, don't test me 🇩🇪). I also have an opinion about every book I've ever read and I will share it unprompted.</p>
+                        <p class="about-extra">When I'm not editing or writing, you'll find me at the piano, eating sushi for the third time this week, deep in an indie or '80s playlist, or learning a fifth language. I also have an opinion about every book I've ever read, and I will share it unprompted.</p>
 
                         <div style="margin-top: 3rem;">
                             <h3 style="margin-bottom: 1rem;">My Editing Philosophy</h3>
-                            <p><strong>Preserve Your Voice:</strong> Your unique voice is what makes your story yours. I will never erase it — only strengthen it.</p>
-                            <p><strong>Clear Communication:</strong> You'll always know what I'm thinking and why I suggest changes, so the process feels collaborative, not mysterious.</p>
-                            <p><strong>Honest Feedback:</strong> I'll tell you what's working beautifully and what needs work — always with kindness, always with respect.</p>
+                            <p><strong>Preserve Your Voice:</strong> Your unique voice is what makes your story yours. I will never erase it, only strengthen it.</p>
+                            <p><strong>Clear Communication:</strong> You'll always know what I'm thinking and why I suggest changes, so the process feels collaborative.</p>
+                            <p><strong>Honest Feedback:</strong> I'll tell you what's working beautifully and what needs work, with kindness and respect.</p>
                             <p><strong>Your Success is My Success:</strong> I celebrate every step and milestone with you. We are in this together.</p>
                         </div>
                     </div>
@@ -150,48 +183,49 @@
         </section>
     </main>
 
-  <footer class="footer">
-    <div class="container">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <img src="../Logos/logo.png" alt="Ink & Insights Logo" class="footer-logo">
-                <p class="tagline">Where Creativity Meets Strategy</p>
-                <p class="footer-description">Professional book editing services helping indie authors transform their manuscripts into polished, publishable works.</p>
-                <div style="display:flex;gap:10px;margin-top:16px;">
-                    <a href="https://www.instagram.com/inkandinsightsservices/" target="_blank" rel="noopener" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Instagram</a>
-                    <span style="color:rgba(255,255,255,0.3);">·</span>
-                    <a href="https://www.threads.com/@inkandinsightsservices" target="_blank" rel="noopener" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Threads</a>
-                    <span style="color:rgba(255,255,255,0.3);">·</span>
-                    <a href="mailto:inkndinsightsservices@gmail.com" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Email</a>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../Logos/logo.png" alt="Ink &amp; Insights Logo" class="footer-logo">
+                    <p class="tagline">Where Creativity Meets Strategy</p>
+                    <p class="footer-description">Professional book editing services helping indie authors transform their manuscripts into polished, publishable works.</p>
+                    <div style="display:flex;gap:10px;margin-top:16px;">
+                        <a href="https://www.instagram.com/inkandinsightsservices/" target="_blank" rel="noopener" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Instagram</a>
+                        <span style="color:rgba(255,255,255,0.3);">·</span>
+                        <a href="https://www.threads.com/@inkandinsightsservices" target="_blank" rel="noopener" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Threads</a>
+                        <span style="color:rgba(255,255,255,0.3);">·</span>
+                        <a href="mailto:inkndinsightsservices@gmail.com" style="color:#e4d5d6;font-size:0.85rem;text-decoration:none;">Email</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../Pages/services.html">Services</a></li>
+                        <li><a href="../Pages/projects.html">Projects</a></li>
+                        <li><a href="../Pages/credentials.html">Credentials</a></li>
+                        <li><a href="../Pages/about.html">About</a></li>
+                        <li><a href="../Pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Get in Touch</h3>
+                    <ul>
+                        <li><a href="mailto:inkndinsightsservices@gmail.com">Send an email</a></li>
+                        <li><a href="../Pages/contact.html">Free Sample Edit</a></li>
+                        <li><a href="https://form.jotform.com/260745240333046" target="_blank" rel="noopener">Budget Form</a></li>
+                        <li><a href="../Pages/services.html">View Services</a></li>
+                    </ul>
                 </div>
             </div>
-            <div class="footer-column">
-                <h3>Pages</h3>
-                <ul>
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../Pages/services.html">Services</a></li>
-                    <li><a href="../Pages/projects.html">Projects</a></li>
-                    <li><a href="../Pages/credentials.html">Credentials</a></li>
-                    <li><a href="../Pages/about.html">About</a></li>
-                    <li><a href="../Pages/contact.html">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h3>Get in Touch</h3>
-                <ul>
-                    <li><a href="mailto:inkndinsightsservices@gmail.com">Send an email</a></li>
-                    <li><a href="../Pages/contact.html">Free Sample Edit</a></li>
-                    <li><a href="https://form.jotform.com/260745240333046" target="_blank" rel="noopener">Budget Form</a></li>
-                    <li><a href="../Pages/services.html">View Services</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ink &amp; Insights. All rights reserved.</p>
+                <p>Made with 💜 by Avery Jensen</p>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Ink & Insights. All rights reserved.</p>
-            <p>Made with 💜 by Avery Jensen</p>
-        </div>
-    </div>
-</footer>
+    </footer>
+
     <script src="../script.js"></script>
     <script defer src="/_vercel/insights/script.js"></script>
 </body>
